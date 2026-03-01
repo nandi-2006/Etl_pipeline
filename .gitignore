@@ -1,0 +1,18 @@
+# Large data files
+flights_sample_3m.csv
+summary_data.json
+
+# Node dependencies
+node_modules/
+dist/
+.env
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
